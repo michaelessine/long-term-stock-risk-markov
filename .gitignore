@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Generated data
+data/prices/
+data/features/
+data/states/
+data/*.csv
